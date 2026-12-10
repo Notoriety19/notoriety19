@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Buğra Yiğit</h1>
+<h1 align="center">Buğra Yiğit</h1>
 
 <pre align="center">
 ██╗  ██╗███████╗██╗     ██╗      ██████╗ 
@@ -8,55 +8,46 @@
 ██║  ██║███████╗███████╗███████╗╚██████╔╝
 ╚═╝  ╚═╝╚══════╝╚══════╝╚══════╝ ╚═════╝
 </pre>
-
-### About Me:
-- Fragrantica profile: [Notoriety.tr](https://www.fragrantica.com/member/2373388)
-- Studying Mechatronics (2nd year) at Balıkesir University (Edremit MYO).
-- My approach to technical work combines structured troubleshooting, hands-on maintenance, and sensory/analytical documentation.
-- Completed 6 months of electrical maintenance and technical drawing (`pCon.planner`) experience at HABAŞ in Aliağa.
-- Working with Siemens S7-1200 PLC, SolidWorks, Arduino, C++, and Python.
-- Documenting fragrance analysis, note structures, and scent culture for niche and designer perfumes.
-- Producing beats and vocal mixes in FL Studio under `noto` / `Notoriety`.
-- Playing CS2 (FACEIT Level 10), Valorant, and sim racing / drift setups (`Assetto Corsa`).
-
-### Skill Set:
-#### Automation & Engineering
-<p align="left">
-  <img src="https://img.shields.io/badge/Siemens-S7--1200_PLC-005C99?style=for-the-badge&logo=siemens&logoColor=white" />
-  <img src="https://img.shields.io/badge/CAD-SolidWorks-DA1F26?style=for-the-badge&logo=dassaultsystemes&logoColor=white" />
-  <img src="https://img.shields.io/badge/Drawing-pCon.planner-2E7D32?style=for-the-badge" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1100&color=E5A93C&center=true&vCenter=true&width=560&lines=Mechatronics+%26+Industrial+Automation;Olfactory+Culture+%26+Sensory+Notes;CS2+FACEIT+Lvl+10+%7C+Sim+Drift+%7C+FL+Studio" alt="Typing SVG" />
 </p>
 
-#### Languages
+<br>
+
+| 🔧 Engineering & Field | 🧪 Culture, Sound & Craft |
+| :--- | :--- |
+| **Balıkesir Univ. (Edremit MYO)** — Mechatronics (2nd Yr) | **Fragrantica (`Notoriety.tr`)** — Perfume & note analysis |
+| **HABAŞ (Aliağa)** — 6 mos Electrical Maintenance & `pCon.planner` | **FL Studio** — Beat production & vocal mixing (`noto`) |
+| **Stack:** Siemens S7-1200 PLC, SolidWorks, C++, Python, Lua, Arduino | **Gaming & Sim:** CS2 (FACEIT Lvl 10), Valorant, Assetto Corsa |
+
+<br>
+
+### 🛠️ Tools & Stack
 <p align="left">
+  <img src="https://img.shields.io/badge/S7--1200-PLC-0B192C?style=for-the-badge&labelColor=1F242D&color=2E6F95" />
+  <img src="https://img.shields.io/badge/CAD-SolidWorks-0B192C?style=for-the-badge&labelColor=1F242D&color=B8292F" />
+  <img src="https://img.shields.io/badge/Drawing-pCon.planner-0B192C?style=for-the-badge&labelColor=1F242D&color=2D6A4F" />
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" />
-</p>
-
-#### Others
-<p align="left">
   <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/FL_Studio-FF6600?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Linux-1F242D?style=for-the-badge&logo=linux&logoColor=E5A93C" />
+  <img src="https://img.shields.io/badge/FL_Studio-1F242D?style=for-the-badge&color=D95F02" />
 </p>
 
-### Connect with me:
+### 🌐 Links
 <p align="left">
   <a href="https://github.com/Notoriety19">
-    <img src="https://img.shields.io/badge/GitHub-Notoriety19-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-Notoriety19-161B22?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://www.fragrantica.com/member/2373388">
-    <img src="https://img.shields.io/badge/Fragrantica-Notoriety.tr-734F33?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Fragrantica-Notoriety.tr-2B1E16?style=for-the-badge&color=734F33" />
   </a>
 </p>
 
-### Contribution Snake:
+### 🐍 Contribution Snake
 <p align="center">
   <img src="https://github.com/Notoriety19/Notoriety19/blob/output/github-contribution-grid-snake.svg?raw=true" alt="Snake Game" />
 </p>
 
-<p align="center"><b>Notoriety19</b></p>
-
-<h3 align="center">💻 Check Out My Repos ⬇️</h3>
+<h4 align="center">💻 Check Out My Repos ⬇️</h4>

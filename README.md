@@ -1,6 +1,10 @@
 # <p align="center">👋 Selam, ben Buğra Yiğit</p>
 
 <p align="center">
+  <img src="https://i.pinimg.com/736x/20/51/5a/20515a7b2245acbe28457e11afaa6ddb.jpg" alt="Buğra Yiğit Profile Banner" width="30%" />
+</p>
+
+<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=140&section=header&text=Mechatronics%20&%20Fragrance%20Analysis&fontSize=40" />
 </p>
 
@@ -8,6 +12,15 @@
   <img src="https://img.shields.io/badge/Mechatronics-Balıkesir%20University-blue?style=for-the-badge&logo=engineering" />
   <img src="https://img.shields.io/badge/Focus-Automation%20%26%20Robotics-orange?style=for-the-badge&logo=arduino" />
   <img src="https://img.shields.io/badge/Interest-Fragrance%20Collector-purple?style=for-the-badge&logo=superuser" />
+</p>
+
+---
+
+### 🎮 Gaming Performance
+<p align="center">
+  <img src="https://img.shields.io/badge/CS2-Faceit_Level_10-DE963D?style=for-the-badge&logo=counter-strike&logoColor=white" />
+  <img src="https://img.shields.io/badge/Elo-2200+-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Valorant-Ascendant_2-04D8A5?style=for-the-badge&logo=valorant&logoColor=white" />
 </p>
 
 ---

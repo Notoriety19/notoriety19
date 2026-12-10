@@ -1,64 +1,62 @@
-# <p align="center">👋 Selam, ben Buğra Yiğit</p>
+<h1 align="center">Hi, I'm Buğra Yiğit</h1>
 
-<p align="center">
-  <img src="https://i.pinimg.com/736x/20/51/5a/20515a7b2245acbe28457e11afaa6ddb.jpg" alt="Buğra Yiğit Profile Banner" width="30%" />
-</p>
+<pre align="center">
+██╗  ██╗███████╗██╗     ██╗      ██████╗ 
+██║  ██║██╔════╝██║     ██║     ██╔═══██╗
+███████║█████╗  ██║     ██║     ██║   ██║
+██╔══██║██╔══╝  ██║     ██║     ██║   ██║
+██║  ██║███████╗███████╗███████╗╚██████╔╝
+╚═╝  ╚═╝╚══════╝╚══════╝╚══════╝ ╚═════╝
+</pre>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=140&section=header&text=Mechatronics%20&%20Fragrance%20Analysis&fontSize=40" />
-</p>
+### About Me:
+- Fragrantica profile: [Notoriety.tr](https://www.fragrantica.com/member/2373388)
+- Studying Mechatronics (2nd year) at Balıkesir University (Edremit MYO).
+- My approach to technical work combines structured troubleshooting, hands-on maintenance, and sensory/analytical documentation.
+- Completed 6 months of electrical maintenance and technical drawing (`pCon.planner`) experience at HABAŞ in Aliağa.
+- Working with Siemens S7-1200 PLC, SolidWorks, Arduino, C++, and Python.
+- Documenting fragrance analysis, note structures, and scent culture for niche and designer perfumes.
+- Producing beats and vocal mixes in FL Studio under `noto` / `Notoriety`.
+- Playing CS2 (FACEIT Level 10), Valorant, and sim racing / drift setups (`Assetto Corsa`).
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Mechatronics-Balıkesir%20University-blue?style=for-the-badge&logo=engineering" />
-  <img src="https://img.shields.io/badge/Focus-Automation%20%26%20Robotics-orange?style=for-the-badge&logo=arduino" />
-  <img src="https://img.shields.io/badge/Interest-Fragrance%20Collector-purple?style=for-the-badge&logo=superuser" />
-</p>
-
----
-
-### 🎮 Gaming Performance
-<p align="center">
-  <img src="https://img.shields.io/badge/CS2-Faceit_Level_10-DE963D?style=for-the-badge&logo=counter-strike&logoColor=white" />
-  <img src="https://img.shields.io/badge/Elo-2200+-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Valorant-Ascendant_2-04D8A5?style=for-the-badge&logo=valorant&logoColor=white" />
-</p>
-
----
-
-### 🛠️ Teknik Yetkinlikler & Araçlar
+### Skill Set:
+#### Automation & Engineering
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=arduino,cpp,python,visualstudio,linux,github,raspberrypi,matlab" />
+  <img src="https://img.shields.io/badge/Siemens-S7--1200_PLC-005C99?style=for-the-badge&logo=siemens&logoColor=white" />
+  <img src="https://img.shields.io/badge/CAD-SolidWorks-DA1F26?style=for-the-badge&logo=dassaultsystemes&logoColor=white" />
+  <img src="https://img.shields.io/badge/Drawing-pCon.planner-2E7D32?style=for-the-badge" />
 </p>
 
+#### Languages
 <p align="left">
-  <img src="https://img.shields.io/badge/CAD-SolidWorks-DA1F26?style=flat-square&logo=dassaultsystemes" />
-  <img src="https://img.shields.io/badge/PLC_Programming-S7--1200-005C99?style=flat-square" />
-  <img src="https://img.shields.io/badge/Industrial_IoT-Black?style=flat-square&logo=internet-of-things" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" />
 </p>
 
----
-
-### 🧪 Koku Kültürü & Parfümeri
-> "Teknik disiplini duyusal analizle birleştiriyorum. Koku hafızası ve parfümeri sanatı üzerine dökümantasyonlar hazırlıyorum."
-
+#### Others
 <p align="left">
-  <img src="https://img.shields.io/badge/Signature_Scent-LV_L'Immensité-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/FL_Studio-FF6600?style=for-the-badge" />
+</p>
+
+### Connect with me:
+<p align="left">
+  <a href="https://github.com/Notoriety19">
+    <img src="https://img.shields.io/badge/GitHub-Notoriety19-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
   <a href="https://www.fragrantica.com/member/2373388">
-    <img src="https://img.shields.io/badge/Fragrantica-Koleksiyon-734F33?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Fragrantica-Notoriety.tr-734F33?style=for-the-badge" />
   </a>
 </p>
 
----
-
-### 🐍 Contribution Snake
+### Contribution Snake:
 <p align="center">
   <img src="https://github.com/Notoriety19/Notoriety19/blob/output/github-contribution-grid-snake.svg?raw=true" alt="Snake Game" />
 </p>
 
-<p align="right">
-  <img src="https://komarev.com/ghpvc/?username=Notoriety19&color=blue&style=flat-square&label=DATA+TRAFFIC" alt="Visitor Counter" />
-</p>
+<p align="center"><b>Notoriety19</b></p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=auto&height=20&section=footer" />
-</p>
+<h3 align="center">💻 Check Out My Repos ⬇️</h3>
